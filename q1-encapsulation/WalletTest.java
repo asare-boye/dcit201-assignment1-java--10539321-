@@ -1,3 +1,4 @@
+//Name: Nana Akua Agyeibea Asare-Boye | Student ID: 10539321 | Q1 - Encapsulation
 public class WalletTest{
     public static void main(String[] args){
         System.out.println("MoMoWallet Testing\n");
