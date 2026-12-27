@@ -1,3 +1,4 @@
+//Name: Nana Akua Agyeibea Asare-Boye | Student ID: 10539321 | Q1 - Encapsulation
 public class MoMoWallet{
     private String ownerName;
     private final String phoneNumber;
