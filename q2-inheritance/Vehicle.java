@@ -1,4 +1,4 @@
-//Name: Nana Akua Agyeibea Asare-Boye | Student ID: 10539321 | Q2 -
+//Name: Nana Akua Agyeibea Asare-Boye | Student ID: 10539321 | Q2 - Inheritance
 public class Vehicle{
     private final String registrationNumber;
     private final int capacity;

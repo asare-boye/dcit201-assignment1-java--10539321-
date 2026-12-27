@@ -8,5 +8,13 @@ public class Trotro extends Vehicle {
         this.route = route;
     }
 
-    @
+    @Override 
+    public double calculateFare(double km){
+        return baseFare + 0.08 * km;
+    }
+
+    @Override
+    public String getDetails(){
+        return super.getDetails() + "\nRoute: " + route;
+    }
 }
