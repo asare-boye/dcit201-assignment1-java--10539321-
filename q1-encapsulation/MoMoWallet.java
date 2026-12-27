@@ -12,7 +12,7 @@ public class MoMoWallet{
             throw new IllegalArgumentException("Your phone number must start with 0 and be ten digits.");
         }
 
-        for (int i = 0 < phoneNumber.length(); i++){
+        for (int i = 0; i < phoneNumber.length(); i++){
             if (!Character.isDigit(phoneNumber.charAt(i))){
                 throw new IllegalArgumentException("Your phone number must contain only digits");
             }
@@ -22,7 +22,7 @@ public class MoMoWallet{
             throw new IllegalArgumentException("Your pin must be four digits long.");
         }
 
-        for (int i = 0 < pin.length(); i++){
+        for (int i = 0; i < pin.length(); i++){
             if (!Character.isDigit(pin.charAt(i))){
                 throw new IllegalArgumentExpection("Your pin must be four digits long.");
             }
@@ -81,7 +81,7 @@ public class MoMoWallet{
     }
 
     public String getPhoneNumber(){
-        return phoneNunber;
+        return phoneNumber;
     }
 
     public double getBalance(){
@@ -102,7 +102,7 @@ public class MoMoWallet{
 
     @Override
     public String toString(){
-        return String.format("%s (%s): GHS %.2f", ownerName. getMaskedPhone(). balance);
+        return String.format("%s (%s): GHS %.2f", ownerName, getMaskedPhone(), balance);
     }
 
 
