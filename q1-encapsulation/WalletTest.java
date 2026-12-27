@@ -52,7 +52,7 @@ public class WalletTest{
 
         //Test for Invalid Phone Number
         try{
-        MoMoWallet errorFiifi = new MoMoWallet("Fiifi Doe", "2452764", "0001");
+        MoMoWallet fiifi = new MoMoWallet("Fiifi Doe", "2452764", "0001");
         System.out.println("Invalid Phone Number Detected!");
         } catch (IllegalArgumentException e){
             System.out.println("Caught an expection: " + e.getMessage());

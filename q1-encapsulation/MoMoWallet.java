@@ -25,7 +25,7 @@ public class MoMoWallet{
 
         for (int i = 0; i < pin.length(); i++){
             if (!Character.isDigit(pin.charAt(i))){
-                throw new IllegalArgumentExpection("Your pin must be four digits long.");
+                throw new IllegalArgumentException("Your pin must be four digits long.");
             }
         }
 
