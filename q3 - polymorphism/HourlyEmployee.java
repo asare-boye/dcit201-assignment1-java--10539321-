@@ -1,3 +1,4 @@
+//Name: Nana Akua Agyeibea Asare-Boye | Student ID: 10539321 | Q3 - Polymorphism
 
 public class HourlyEmployee extends Employee{
     private double hourlyRate;
