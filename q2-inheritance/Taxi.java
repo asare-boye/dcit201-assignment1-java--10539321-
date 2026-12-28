@@ -4,7 +4,7 @@ public class Taxi extends Vehicle{
     private boolean airConditioned;
     
 
-    public Taxi(String registrationNumber, double baseFare, boolean airconditioned){
+    public Taxi(String registrationNumber, double baseFare, boolean airConditioned){
         super(registrationNumber, 4, baseFare);
         this.airConditioned = airConditioned;
     }
