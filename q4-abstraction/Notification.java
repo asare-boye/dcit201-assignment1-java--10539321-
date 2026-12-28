@@ -27,7 +27,7 @@ public abstract class Notification {
             return String.format("[%s] Failed: Invalid Recipient (%s)", getChannel(), recipient);
         }
         String preview = message.length() > 30 ? message.substring(0, 30) + "..." : message;
-        return String.format("[%s] Sent to %s: \"%s\" | Cost: GHS %.2f, getChannel(), recipient, preview, getCost());
+        return String.format("[%s] Sent to %s: \"%s\" | Cost: GHS %.2f", getChannel(), recipient, preview, getCost());
     }
 
 
