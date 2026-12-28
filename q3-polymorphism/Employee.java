@@ -12,7 +12,7 @@ public class Employee {
 
     }
     
-    public String getname(){
+    public String getName(){
         return name;
     }
 
@@ -30,6 +30,6 @@ public class Employee {
 
     @Override 
     public String toString(){
-        return String.format("[%s] % (%s) \nSalary: GHS %.2f", staffId, name, getRole(), calculatePay());
+        return String.format("[%s] %s (%s) \nSalary: GHS %.2f", staffId, name, getRole(), calculatePay());
     }
 }
