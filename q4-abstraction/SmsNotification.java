@@ -1,3 +1,5 @@
+//Name: Nana Akua Agyeibea Asare-Boye | Student ID: 10539321 | Q4 - Abstraction
+
 public class SmsNotification extends Notification implements Schedulable{
     public SmsNotification(String recipient, String message){
     super(recipient, message);
