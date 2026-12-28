@@ -12,15 +12,16 @@ public class Taxi extends Vehicle{
     @Override
     public double calculateFare(double km){
         double fare = super.calculateFare(km);
-        if (airConditioned){
-            fare+= fare * 0.20;
+        if (airConditioned == true){
+            return fare * 1.20;
+        }else{
+            return super.calculateFare(km);
         }
-        return fare;
     }
 
     @Override 
     public String getDetails(){
-        if(airConditioned){
+        if(airConditioned == true){
             return super.getDetails() + "\nA/C: Yes";
         }else{
             return super.getDetails() + "\nA/C: No";  

@@ -1,3 +1,5 @@
+//Name: Nana Akua Agyeibea Asare-Boye | Student ID: 10539321 | Q2 - Inheritance
+
 public class VipBus extends IntercityBus{
     private boolean hasWifi;
 
